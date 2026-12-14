@@ -9,6 +9,7 @@ Leetcode Solutions
 | [0001-two-sum](https://github.com/Chinmay-2006/Leetcode_Solutions/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/Chinmay-2006/Leetcode_Solutions/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/Chinmay-2006/Leetcode_Solutions/tree/master/0027-remove-element) |
+| [0041-first-missing-positive](https://github.com/Chinmay-2006/Leetcode_Solutions/tree/master/0041-first-missing-positive) |
 | [0088-merge-sorted-array](https://github.com/Chinmay-2006/Leetcode_Solutions/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Chinmay-2006/Leetcode_Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Chinmay-2006/Leetcode_Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -88,6 +89,7 @@ Leetcode Solutions
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Chinmay-2006/Leetcode_Solutions/tree/master/0001-two-sum) |
+| [0041-first-missing-positive](https://github.com/Chinmay-2006/Leetcode_Solutions/tree/master/0041-first-missing-positive) |
 | [0169-majority-element](https://github.com/Chinmay-2006/Leetcode_Solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Chinmay-2006/Leetcode_Solutions/tree/master/0217-contains-duplicate) |
 | [0387-first-unique-character-in-a-string](https://github.com/Chinmay-2006/Leetcode_Solutions/tree/master/0387-first-unique-character-in-a-string) |
